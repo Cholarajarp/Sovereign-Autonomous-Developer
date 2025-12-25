@@ -4,7 +4,7 @@ A local, autonomous coding agent that runs on your machine using open models (e.
 
 ## 🚀 Features
 
-- **CLI-first & Local**: Run the agent from your terminal (`main.py` / `run_agent.py`). The repository no longer ships a web frontend.
+- **CLI-first & Local**: Run the agent from your terminal (`main.py` / `run_agent.py`). 
 - **Model Agnostic**: Uses Ollama-hosted models — pick one that fits your hardware (7B, 14B, 32B, etc.).
 - **API Keys / Hosted Fallbacks**: Supports environment-provided API keys for private Ollama instances or hosted services (e.g., OpenAI).
 - **Cyclic Architecture**: Implements a "Plan → Code → Execute → Debug" loop with LangGraph.
@@ -184,4 +184,5 @@ Notes:
 Feel free to open issues or PRs. If you add a web UI or other integration, document the steps and required env vars in this README.
 
 ---
+
 
