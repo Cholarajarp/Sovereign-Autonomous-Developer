@@ -185,7 +185,3 @@ Feel free to open issues or PRs. If you add a web UI or other integration, docum
 
 ---
 
-## License
-
-(Include your license here)
-
