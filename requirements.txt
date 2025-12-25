@@ -1,0 +1,13 @@
+langgraph>=0.2.0
+langchain-ollama
+fastmcp
+langchain-mcp-adapters
+pydantic>=2.0.0
+langchain-core
+# Web UI removed from repository; Streamlit is no longer required
+langgraph-checkpoint-sqlite
+nest_asyncio
+httpx
+python-dotenv
+pytest
+ruff
